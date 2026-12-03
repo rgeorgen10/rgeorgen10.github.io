@@ -3,6 +3,10 @@
   object-fit: cover;
 }
 
+.hockey-card-image {
+  object-position: center top;
+}
+
 .hobby-image-link {
   background-color: #edf5f7;
 }
