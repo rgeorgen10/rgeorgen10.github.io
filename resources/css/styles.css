@@ -73,3 +73,153 @@ footer h2 {
 footer p {
   margin-bottom: 0;
 }
+
+.resume-page .navbar.bg-body-tertiary,
+.resume-page footer {
+  background-color: #0b5670 !important;
+}
+
+.resume-page .navbar .navbar-brand,
+.resume-page .navbar .nav-link,
+.resume-page footer,
+.resume-page footer a {
+  color: #fff;
+}
+
+.resume-page .navbar .nav-link.active {
+  font-weight: 700;
+}
+
+.resume-page .navbar .nav-link:hover,
+.resume-page .navbar .nav-link:focus-visible,
+.resume-page footer a:hover {
+  color: #b8edff;
+}
+
+.resume-page .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.resume-page .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.resume-main {
+  max-width: 1000px;
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.resume-page .resume-panel {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(16, 49, 69, 0.08);
+  margin-bottom: 24px;
+  padding: clamp(20px, 4vw, 32px);
+}
+
+.resume-page .resume-panel h2 {
+  color: #12344a;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.resume-contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.resume-page a {
+  color: #07536c;
+}
+
+.resume-page a:focus-visible {
+  outline: 3px solid #f0a202;
+  outline-offset: 3px;
+}
+
+.resume-page .btn-primary {
+  --bs-btn-bg: #07536c;
+  --bs-btn-border-color: #07536c;
+  --bs-btn-hover-bg: #063e50;
+  --bs-btn-hover-border-color: #063e50;
+}
+
+.resume-page a.btn-primary,
+.resume-page a.btn-primary:hover,
+.resume-page a.btn-primary:focus-visible {
+  color: #fff;
+}
+
+.resume-page .btn-outline-primary {
+  --bs-btn-color: #07536c;
+  --bs-btn-border-color: #1687a8;
+  --bs-btn-hover-bg: #07536c;
+  --bs-btn-hover-border-color: #07536c;
+  --bs-btn-hover-color: #fff;
+}
+
+.resume-page a.btn-outline-primary:hover,
+.resume-page a.btn-outline-primary:focus-visible {
+  color: #fff;
+}
+
+.resume-entry + .resume-entry {
+  border-top: 1px solid #dce5e9;
+  margin-top: 24px;
+  padding-top: 24px;
+}
+
+.resume-entry h3,
+.resume-skill-heading {
+  color: #12344a;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.resume-entry-meta {
+  color: #596c78;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.resume-entry ul {
+  margin-bottom: 0;
+}
+
+.resume-page footer a {
+  font-weight: 600;
+}
+
+@media print {
+  .resume-page {
+    background: #fff;
+  }
+
+  .resume-page nav,
+  .resume-page .hero,
+  .resume-actions,
+  .resume-page footer,
+  .resume-page .btn {
+    display: none !important;
+  }
+
+  .resume-page .resume-panel {
+    break-inside: avoid;
+    box-shadow: none;
+    margin-bottom: 16px;
+    padding: 0;
+  }
+}

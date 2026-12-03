@@ -7,7 +7,30 @@ body {
 }
 
 .navbar.bg-body-tertiary {
-  background-color: #00b0e6 !important;
+  background-color: #0b5670 !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .nav-link.active {
+  color: #fff;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+  color: #b8edff;
+}
+
+.navbar .nav-link.active {
+  font-weight: 700;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
 }
 
 .hero {
@@ -68,6 +91,15 @@ body {
   color: #1687a8;
 }
 
+.section-description {
+  color: #435665;
+  margin: 12px 0 0;
+}
+
+.other-projects {
+  margin-top: 64px;
+}
+
 .project-card {
   border: 0;
   border-radius: 12px;
@@ -93,14 +125,57 @@ body {
   align-self: flex-start;
 }
 
+.featured-card {
+  border-top: 4px solid #1687a8;
+}
+
+.project-label {
+  align-self: flex-start;
+  background-color: #e4f6fb;
+  border-radius: 999px;
+  color: #07536c;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+  padding: 4px 10px;
+  text-transform: uppercase;
+}
+
+.project-note {
+  color: #596c78;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.project-card .btn:focus-visible,
+.github-more a:focus-visible,
+.navbar a:focus-visible {
+  outline: 3px solid #f0a202;
+  outline-offset: 3px;
+}
+
+.project-card .btn-outline-primary {
+  --bs-btn-color: #07536c;
+  --bs-btn-border-color: #1687a8;
+  --bs-btn-hover-bg: #07536c;
+  --bs-btn-hover-border-color: #07536c;
+  --bs-btn-hover-color: #fff;
+}
+
 .github-more {
   color: #435665;
   margin: 32px 0 0;
   text-align: center;
 }
 
+.github-more a {
+  color: #07536c;
+  font-weight: 600;
+}
+
 footer {
-  background-color: #00b0e6;
+  background-color: #0b5670;
   box-sizing: border-box;
   color: white;
   margin-top: auto;

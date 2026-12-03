@@ -1,167 +1,228 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Resume of Riley Georgen-Schwartz, a Computer Science student at CU Boulder.">
     <link rel="stylesheet" href="/resources/css/bootstrap/css/bootstrap.css">
     <link rel="stylesheet" href="/resources/css/styles.css">
     <title>Georgen's Place | Resume</title>
 </head>
 
-<body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="/">Georgen's Place</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="hobbies.html">Hobbies</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="projects.html">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="resume.html">Resume</a>
-                    </li>
+<body class="resume-page">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="/">Georgen's Place</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="hobbies.html">Hobbies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="projects.html">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="resume.html">Resume</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="hero">
+            <div class="hero-copy">
+                <p class="hero-eyebrow">Computer Science · CU Boulder</p>
+                <h1>Riley Georgen-Schwartz</h1>
+                <p class="hero-tagline">Computer Science student seeking a Summer 2027 software engineering internship.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container resume-main py-5">
+        <div class="resume-actions">
+            <a class="btn btn-primary" href="/resources/resume.pdf" download>Download resume (PDF)</a>
+            <a class="btn btn-outline-primary" href="/resources/resume.pdf" target="_blank"
+                rel="noopener noreferrer">View PDF</a>
+        </div>
+
+        <section class="resume-panel resume-contact" aria-label="Contact information">
+            <ul class="resume-contact-list">
+                <li>Broomfield, CO</li>
+                <li><a href="tel:+17204197024">720-419-7024</a></li>
+                <li><a href="mailto:rgeorgen10@gmail.com">rgeorgen10@gmail.com</a></li>
+                <li><a href="https://github.com/rgeorgen10" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://georgenswebsite.com" target="_blank"
+                        rel="noopener noreferrer">georgenswebsite.com</a></li>
+            </ul>
+        </section>
+
+        <section class="resume-panel" aria-labelledby="summary-heading">
+            <h2 id="summary-heading">Summary</h2>
+            <p class="mb-0">Computer Science student at CU Boulder (3.9 GPA) seeking a Summer 2027 software engineering
+                internship. Strong foundation in C, Python, and low-level programming, with projects spanning
+                command-line tools, systems software, and web deployment.</p>
+        </section>
+
+        <section class="resume-panel" aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <article class="resume-entry">
+                <h3>B.S. Computer Science</h3>
+                <p class="resume-entry-meta">University of Colorado Boulder · Expected May 2028</p>
+                <ul>
+                    <li>Minor in Computer Engineering; GPA: 3.9</li>
+                    <li>College of Engineering and Applied Science</li>
+                    <li>Relevant coursework: Algorithms, Operating Systems, Software Development</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="resume-panel" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Technical Skills</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-3">
+                <div class="col">
+                    <h3 class="resume-skill-heading">Languages</h3>
+                    <p class="mb-0">Python, C, C++, JavaScript, Node.js, SQL, Bash, x86 Assembly, HTML/CSS</p>
+                </div>
+                <div class="col">
+                    <h3 class="resume-skill-heading">Tools &amp; Platforms</h3>
+                    <p class="mb-0">Linux, Git, Docker, CI/CD, Bootstrap, Handlebars, Apache, Virtual Machines</p>
+                </div>
+                <div class="col">
+                    <h3 class="resume-skill-heading">Other</h3>
+                    <p class="mb-0">Hardware/software troubleshooting, system administration</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="resume-panel" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <div class="resume-entry">
+                <h3>
+                    <a href="https://github.com/rgeorgen10/Arch-Linux-Install-Assistant" target="_blank"
+                        rel="noopener noreferrer">Arch Linux Install Assistant</a>
+                </h3>
+                <p class="resume-entry-meta">C · 2026</p>
+                <ul>
+                    <li>Built a CLI installer that automates Arch Linux setup, including disk detection, automatic and
+                        manual partitioning, UEFI/BIOS detection, kernel selection, bootloader configuration, and
+                        desktop environment setup.</li>
+                    <li>Tested across emulated UEFI and BIOS environments using virtual machines.</li>
                 </ul>
             </div>
-        </div>
-    </nav>
-    <div class="hero">
-        <div class="hero-copy">
-            <p class="hero-eyebrow">Education, skills, and experience</p>
-            <h1>Resume</h1>
-            <p class="hero-tagline">A snapshot of what I've learned and the work I've done.</p>
-        </div>
-    </div>
-    </header>
-    <main class="container py-4">
-        <a class="btn btn-primary mb-4 d-block mx-auto" href="../resources/resume.pdf" download>Download Resume for More
-            Information</a>
-        <div class="container bg-light">
-            <article class="mb-4">
-                <h2 class="text-info h3">Education</h2>
-                <p>I am a student at the University of Colorado Boulder, pursuing a degree in Computer Science with a
-                    focus
-                    on software development.<br><strong>Graduation Date: May 2028</strong><br><strong>GPA: 3.9</strong>
-                </p>
+            <div class="resume-entry">
+                <h3>
+                    <a href="https://vazlr.onrender.com" target="_blank" rel="noopener noreferrer">Volunteer Organizer
+                        (Vazlr)</a>
+                </h3>
+                <p class="resume-entry-meta">Node.js, SQL, Handlebars · Team of 5 · 2026</p>
+                <ul>
+                    <li>Developed a full-stack volunteer organizing web app; containerized it with Docker and
+                        auto-deployed to Render through a GitHub CI/CD pipeline.</li>
+                    <li>Built the interactive dashboard and calendar front end using HTML/CSS, Bootstrap, JavaScript,
+                        and Handlebars templates.</li>
+                </ul>
+                <a href="https://github.com/ZackM11/Vazlr" target="_blank" rel="noopener noreferrer">View project
+                    repository</a>
+            </div>
+            <div class="resume-entry">
+                <h3>Multithreaded DNS Resolver</h3>
+                <p class="resume-entry-meta">C · 2026</p>
+                <ul>
+                    <li>Built a multithreaded DNS lookup tool where requester threads read hostname files into a shared
+                        bounded buffer and resolver threads resolve names and write results to a log.</li>
+                    <li>Coordinated thread pools with semaphores and sentinel-based shutdown, without global state;
+                        passed shared resources to threads through argument structs.</li>
+                </ul>
+            </div>
+            <div class="resume-entry">
+                <h3>
+                    <a href="https://github.com/rgeorgen10/NVIDIA-Power-Management" target="_blank"
+                        rel="noopener noreferrer">NVIDIA Power Management Utility</a>
+                </h3>
+                <p class="resume-entry-meta">Python · 2026</p>
+                <ul>
+                    <li>Developed a Linux utility for laptops with NVIDIA GPUs that manages GPU power modes at runtime
+                        using udev rules and systemd, calling shell commands where needed.</li>
+                    <li>Reduces battery drain and improves thermal performance.</li>
+                </ul>
+            </div>
+            <div class="resume-entry">
+                <h3>
+                    <a href="https://github.com/rgeorgen10/Connect4" target="_blank" rel="noopener noreferrer">Connect
+                        4 in x86 Assembly</a>
+                </h3>
+                <p class="resume-entry-meta">x86 Assembly · 2024</p>
+                <ul>
+                    <li>Built a fully functional Connect 4 game entirely in x86 Assembly, managing memory and control
+                        flow at a low level.</li>
+                </ul>
+            </div>
+            <div class="resume-entry">
+                <h3>
+                    <a href="https://georgenswebsite.com" target="_blank" rel="noopener noreferrer">Personal Website</a>
+                </h3>
+                <p class="resume-entry-meta">HTML, CSS · Ongoing</p>
+                <ul>
+                    <li>Designed and deployed a personal portfolio site; manage hosting and DNS configuration.</li>
+                </ul>
+            </div>
+            <a class="btn btn-outline-primary mt-3" href="projects.html">Explore more projects</a>
+        </section>
+
+        <section class="resume-panel" aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Experience</h2>
+            <article class="resume-entry">
+                <h3>Sales Associate · Pure Hockey</h3>
+                <p class="resume-entry-meta">Oct 2022 – Present</p>
+                <ul>
+                    <li>Advised 20+ customers per shift on equipment selection and processed sales transactions.</li>
+                    <li>Trained new team members on product knowledge and customer service.</li>
+                </ul>
             </article>
-        </div>
-        <div class="container bg-light">
-            <h2 class="text-info h3">Skills</h2><br>
-            <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">C++</h2>
-                            <p class="card-text">Object-oriented programming, data structures, and software development.
-                            </p>
-                        </div>
-                    </article>
-                </div>
+            <article class="resume-entry">
+                <h3>Independent Lawn Care · Self-Employed</h3>
+                <p class="resume-entry-meta">Apr 2018 – Present</p>
+                <ul>
+                    <li>Managed scheduling, client communication, and billing for a small neighborhood lawn care
+                        business.</li>
+                </ul>
+            </article>
+        </section>
 
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">C</h2>
-                            <p class="card-text">Low-level programming, memory management, and systems development.</p>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">Python</h2>
-                            <p class="card-text">Scripting, automation, application development, and problem solving.
-                            </p>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">Linux</h2>
-                            <p class="card-text">Linux environments, command-line tools, and system configuration.</p>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">Assembly</h2>
-                            <p class="card-text">Computer architecture, registers, instructions, and low-level
-                                programming.
-                            </p>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">System Administration</h2>
-                            <p class="card-text">System setup, user management, troubleshooting, and infrastructure
-                                maintenance.</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </div>
-        <section class="container bg-light mt-4">
-            <h2 class="text-info h3">Projects</h2><br>
-            <div class="row row-cols-1 row-cols-md-3 g-4">
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">Personal Portfolio</h2>
-                            <p class="card-text">A responsive portfolio website built with HTML, CSS, and Bootstrap.</p>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">Arch Linux Install Assistant</h2>
-                            <p class="card-text">A Bash script that automates the installation of Arch Linux, including
-                                partitioning, package
-                                installation, and configuration.
-                            </p>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="col">
-                    <article class="card h-100">
-                        <div class="card-body">
-                            <h2 class="card-title text-info h4">NVIDIA Power Management Script</h2>
-                            <p class="card-text">A Bash script that optimizes power management for NVIDIA graphics
-                                cards, improving battery life
-                                and performance on laptops.
-                            </p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-            <a class="btn btn-primary mt-2 d-block mx-auto" href="projects.html">View More Projects</a>
+        <section class="resume-panel" aria-labelledby="volunteer-heading">
+            <h2 id="volunteer-heading">Volunteer Experience</h2>
+            <article class="resume-entry">
+                <h3>Mentor &amp; Coach · Colorado Ice Wizards</h3>
+                <p class="resume-entry-meta">Oct 2019 – Present</p>
+                <ul>
+                    <li>Coach hockey players with developmental disabilities, including Down syndrome and ASD, adapting
+                        drills and communication to individual needs.</li>
+                </ul>
+            </article>
+            <article class="resume-entry">
+                <h3>IT Volunteer (Genius Bar) · Broomfield High School</h3>
+                <p class="resume-entry-meta">Aug 2022 – May 2023</p>
+                <ul>
+                    <li>Diagnosed and resolved hardware and software issues for students and faculty on a drop-in basis
+                        across Windows and macOS, including peripheral setup and network connectivity.</li>
+                </ul>
+            </article>
         </section>
     </main>
-    <footer class="align-bottom">
-        <h2>Contact Info</h2>
-        <p>Email: rige3130@colorado.edu</p>
+
+    <footer>
+        <h2>Contact</h2>
+        <p><a href="mailto:rgeorgen10@gmail.com">rgeorgen10@gmail.com</a></p>
     </footer>
+    <script src="/resources/css/bootstrap/js/bootstrap.bundle.js"></script>
 </body>
-<script src="/resources/css/bootstrap/js/bootstrap.bundle.js"></script>
 
 </html>
